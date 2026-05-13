@@ -53,12 +53,11 @@ body {
   font-size: 0.87em;
   margin-bottom: 28px;
 }
-
 .social-links {
   display: flex;
   flex-direction: column;
   gap: 1rem;
-}
+}  
 
 .link {
   display: block;
